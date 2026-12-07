@@ -1,0 +1,60 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "citypass-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "expo",
+        "start",
+        "--web",
+        "--port",
+        "8091"
+      ],
+      "cwd": "citypass-portal",
+      "port": 8091
+    },
+    {
+      "name": "citypass-portal-clear",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "expo",
+        "start",
+        "--web",
+        "--clear",
+        "--port",
+        "8091"
+      ],
+      "cwd": "citypass-portal",
+      "port": 8091
+    },
+    {
+      "name": "citypass-scanner-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "expo",
+        "start",
+        "--web",
+        "--port",
+        "8092"
+      ],
+      "cwd": "citypass",
+      "port": 8092
+    },
+    {
+      "name": "citypass-android-metro",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "expo",
+        "start",
+        "--dev-client",
+        "--clear",
+        "--port",
+        "8093"
+      ],
+      "cwd": "citypass",
+      "port": 8093,
+      "autoPort": false
+    }
+  ]
+}
